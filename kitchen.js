@@ -6,6 +6,17 @@ window.KITCHEN = {
   dishes: [
     // ------------------------------------------------------------ cooking
     {
+      id: 'the-landing', name: 'The Landing', stage: 'cooking', date: '2026-11-28',
+      line: 'The first page you see: your hero on a stage, a seat either side for two friends, and PLAY.',
+      cover: 'art/the-landing/cover.png',
+      rounds: [
+        { name: 'Round 1', date: '2026-11-28', img: 'art/the-landing/round-1.png',
+          note: 'The hub was a lot for a new player, so three calmer pages, staged: one that grows as you play, a PLAY page with tabs, and your hero first. Noah picked hero first.' },
+        { name: 'Round 2', date: '2026-11-28', img: 'art/the-landing/round-2.png',
+          note: 'Ten takes on hero first, staged. Noah picked the trio: three heroes on one floor, and an empty seat is a hero shape with a + that waits for a friend.' },
+      ],
+    },
+    {
       id: 'the-perch', name: 'The Perch', stage: 'cooking', date: '2026-11-18',
       line: 'Your base: the eagle flies your side in, and the court round it holds two guard towers.',
       cover: 'art/the-perch/cover.png',
